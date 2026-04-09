@@ -6,52 +6,58 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Link CSS -->
-    <link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="src/output.css">
     <title>Stats Preview Card</title>
 </head>
 
-<body>
+<body class="bg-[#0a0c1b] text-amber-50 flex justify-center items-center min-h-screen">
+    <div class="grid  grid-cols-1 place-items-center max-w-7xl mx-auto lg:grid-cols-2 gap-10 p-10 ">
+        <div class="flex flex-col-reverse items-center lg:flex-row">
+            <!-- Left Content -->
+            <div
+                class="flex  flex-col items-center justify-center gap-10 bg-[#1c1938] rounded-lg p-10 mx-auto lg:flex-1">
+                <h1 class="text-5xl font-bold lg:text-4xl">
+                    Get <span class=" text-purple-600">insights</span> that help your business grow.
+                </h1>
 
-    <div class="card">
+                <p class="text-3xl opacity-50 lg:text-2xl">
+                    Discover the benefits of data analytics and make better
+                    decisions regarding revenue, customer experience,
+                    and overall efficiency.
+                </p>
 
-        <!-- LEFT CONTENT -->
-        <div class="card-text">
-            <h1>
-                Get <span>insights</span> that help your business grow.
-            </h1>
+                <div class="text-center lg:flex flex-row gap-10">
+                    <div class="py-10">
+                        <h2 class="font-bold text-4xl lg:text-3xl">10k+</h2>
+                        <p class="opacity-50 text-3xl lg:text-2xl">COMPANIES</p>
+                    </div>
 
-            <p>
-                Discover the benefits of data analytics and make better
-                decisions regarding revenue, customer experience,
-                and overall efficiency.
-            </p>
+                    <div class="py-10">
+                        <h2 class="font-bold text-4xl lg:text-3xl">314</h2>
+                        <p class="opacity-50 text-3xl lg:text-2xl">TEMPLATES</p>
+                    </div>
 
-            <div class="stats">
-                <div>
-                    <h2>10k+</h2>
-                    <p>COMPANIES</p>
-                </div>
-
-                <div>
-                    <h2>314</h2>
-                    <p>TEMPLATES</p>
-                </div>
-
-                <div>
-                    <h2>12M+</h2>
-                    <p>QUERIES</p>
+                    <div class="py-10">
+                        <h2 class="font-bold text-4xl lg:text-3xl">12M+</h2>
+                        <p class="opacity-50 text-3xl lg:text-2xl">QUERIES</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <!-- RIGHT IMAGE -->
-        <div class="card-image">
-            <img src="https://media.gettyimages.com/id/107592458/photo/three-business-executives-sitting-with-laptop-and-documents-in-office-cafeteria.jpg?s=612x612&w=0&k=20&c=owVyoDpwDVYx6-DWAX936HlSBek0BvApKN72jykwhV4="
-                alt="Office Image">
-        </div>
 
+            <!-- IMAGE -->
+            <div class="">
+                <img class="bg-purple-500 flex-1 w-full"
+                    src="https://media.gettyimages.com/id/107592458/photo/three-business-executives-sitting-with-laptop-and-documents-in-office-cafeteria.jpg?s=612x612&w=0&k=20&c=owVyoDpwDVYx6-DWAX936HlSBek0BvApKN72jykwhV4="
+                    alt="Office Image">
+            </div>
+
+        </div>
     </div>
+
+
+
+
 
 </body>
 
